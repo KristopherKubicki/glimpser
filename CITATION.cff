@@ -3,9 +3,10 @@ message: "If you use Glimpser in your research, please cite it as follows."
 authors:
   - family-names: Kubicki
     given-names: Kristopher
+    orcid: "https://orcid.org/0009-0001-8074-6202"
 title: Glimpser
 version: "0.2.10"
-date-released: 2025-06-03
+date-released: "2026-10-01"
 url: https://github.com/KristopherKubicki/glimpser
 repository-code: https://github.com/KristopherKubicki/glimpser
 license: MIT
